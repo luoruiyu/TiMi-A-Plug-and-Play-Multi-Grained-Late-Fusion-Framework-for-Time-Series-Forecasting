@@ -45,7 +45,7 @@ TiMi-Forecasting/
 By separating the `forward_features` and `forward_head` of traditional SOTA backbones, TiMi acts as an interceptor. It introduces:
 
 * **Adaptive Dual-Channel Routing (Hybrid)**: Integrates both lightweight macro-bias injection (`timi_inj`) and deep micro-reprogramming (`timi_reprog`). The fusion granularity is dynamically balanced during training via learnable weights (`inj_alpha`, `reprog_alpha`).
-* **Noise Margin Mechanism**: Implements a strict `0.1` cosine-similarity dead zone to physically block irrelevant or out-of-domain textual noise from contaminating the temporal representation.
+* **Noise Margin Mechanism**: Implements a strict `0.0` cosine-similarity dead zone to physically block irrelevant or out-of-domain textual noise from contaminating the temporal representation.
 
 ## 📊 Benchmark Results
 
